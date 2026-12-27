@@ -10,9 +10,9 @@ This repository is content-first. Keep the workflow lightweight and treat GitHub
 
 ## Before you edit
 
-For any non-trivial change:
+For any change:
 
-1. Find or create the GitHub issue.
+1. Find or create the GitHub issue. The issue rule in [AGENTS.md](AGENTS.md) says when a small docs fix needs none.
 2. Make sure the issue has a milestone.
 3. Create a branch from `main` using the canonical pattern:
    `<actor>/<type>/<scope>/<task>-<id>`
@@ -27,7 +27,7 @@ For any non-trivial change:
 
 ## Pull requests
 
-- Link the issue.
+- Link the issue with `Closes #<id>`, or `Part of #<id>` when more PRs follow. The `issue-rule` check enforces it.
 - Summarize what changed.
 - Note what you verified and what you did not run.
 

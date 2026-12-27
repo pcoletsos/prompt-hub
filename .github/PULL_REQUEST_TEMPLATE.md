@@ -2,6 +2,8 @@
 
 ## Related issue
 
+Closes #
+
 ## Scope
 
 Describe which content or repo area changed and why.
